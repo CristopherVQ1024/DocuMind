@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
-LOGS=/home/cristopher/Documentos/nucleo-anexos/DocuMind/logs
+LOGS=/home/cristopher/Documentos/nucleo-anexos/DocuMind/pruebas/logs
 export OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false
 
 case "${1:-}" in
